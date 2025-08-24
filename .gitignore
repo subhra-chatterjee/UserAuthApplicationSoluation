@@ -1,0 +1,52 @@
+# Build Folders (you can edit these to match your build output)
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Logs
+*.log
+logs/
+
+# Visual Studio specific
+.vscode/
+.vs/
+*.vcxproj.user
+*.pdb
+
+# Rider specific
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Packages
+*.nupkg
+*.snupkg
+packages/
+
+# Application Insights
+ApplicationInsights.config
+ApplicationInsightsTelemetry.config
+
+# Entity Framework
+*.edmx.diagram
+*.edmx.sql
+*.edmx
+
+# DotNet specific
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Azure
+.localhistory/
+*.publishsettings
